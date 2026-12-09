@@ -57,17 +57,17 @@ const theme = {
 // ============================================================
 const data = {
   title: "Share of job-seeker comments",
-  subtitle: "Job seekers' share of each year's combined comments in both threads. 2026 covers January–July.",
-  source: "Source: Hacker News monthly threads, as of Jul 21, 2026",
+  subtitle: "Job seekers' share of each year's combined comments in both threads. 2026 is year to date, through Dec 9.",
+  source: "Source: Hacker News monthly threads, as of Dec 9, 2026",
   rows: [
-    { year: "2019", seekers: 3086,  hiring: 10021 },
-    { year: "2020", seekers: 3713,  hiring: 8638 },
-    { year: "2021", seekers: 2571,  hiring: 11231 },
-    { year: "2022", seekers: 2936,  hiring: 8642 },
-    { year: "2023", seekers: 4819,  hiring: 6541 },
-    { year: "2024", seekers: 5219,  hiring: 6266 },
-    { year: "2025", seekers: 4663,  hiring: 6012 },
-    { year: "2026", seekers: 3514,  hiring: 3419 },
+    { year: "2019", seekers: 3068,  hiring: 10020 },
+    { year: "2020", seekers: 3695,  hiring: 8635 },
+    { year: "2021", seekers: 2564,  hiring: 11230 },
+    { year: "2022", seekers: 2909,  hiring: 8632 },
+    { year: "2023", seekers: 4788,  hiring: 6523 },
+    { year: "2024", seekers: 5170,  hiring: 6239 },
+    { year: "2025", seekers: 4584,  hiring: 5981 },
+    { year: "2026", seekers: 6491,  hiring: 5160 },
   ],
 };
 data.rows.forEach(d => { d.share = d.seekers / (d.seekers + d.hiring); });

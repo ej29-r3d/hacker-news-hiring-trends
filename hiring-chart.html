@@ -65,43 +65,36 @@ const theme = {
 // ============================================================
 const data = {
   title: "Job-seeker comments overtake hiring comments on Hacker News",
-  subtitle: "Monthly comments in the “Ask HN: Who is hiring?” and “Who wants to be hired?” threads, Jan 2019 to Jul 2026.",
-  source: "Source: Hacker News monthly threads · Jan 2019 – Jul 2026",
+  subtitle: "Monthly comments in the “Ask HN: Who is hiring?” and “Who wants to be hired?” threads, Jan 2019 to Dec 2026.",
+  source: "Source: Hacker News monthly threads · Jan 2019 – Dec 2026 (the Dec threads are still accumulating)",
   seriesHiring: "Who is hiring?",
   seriesSeekers: "Who wants to be hired?",
   // [month, whoWantsToBeHired, whoIsHiring]
   rows: [
-    ["2019-01",239,951],["2019-02",174,828],["2019-03",222,864],["2019-04",290,858],
-    ["2019-05",262,1007],["2019-06",207,787],["2019-07",435,891],["2019-08",253,843],
-    ["2019-09",156,703],["2019-10",363,891],["2019-11",245,732],["2019-12",240,666],
-    ["2020-01",236,694],["2020-02",217,673],["2020-03",335,769],["2020-04",503,597],
-    ["2020-05",319,685],["2020-06",297,655],["2020-07",278,676],["2020-08",405,825],
-    ["2020-09",338,696],["2020-10",279,807],["2020-11",243,802],["2020-12",263,759],
-    ["2021-01",273,839],["2021-02",225,1043],["2021-03",217,959],["2021-04",218,964],
-    ["2021-05",231,913],["2021-06",211,1029],["2021-07",159,977],["2021-08",214,895],
-    ["2021-09",208,955],["2021-10",189,837],["2021-11",231,1007],["2021-12",195,813],
-    ["2022-01",224,757],["2022-02",244,870],["2022-03",246,855],["2022-04",174,787],
-    ["2022-05",264,831],["2022-06",221,842],["2022-07",233,605],["2022-08",287,745],
-    ["2022-09",290,609],["2022-10",265,551],["2022-11",300,627],["2022-12",188,563],
-    ["2023-01",381,523],["2023-02",385,582],["2023-03",384,629],["2023-04",456,574],
-    ["2023-05",355,499],["2023-06",430,528],["2023-07",346,444],["2023-08",444,529],
-    ["2023-09",381,494],["2023-10",493,639],["2023-11",370,596],["2023-12",394,504],
-    ["2024-01",459,481],["2024-02",466,537],["2024-03",429,483],["2024-04",454,485],
-    ["2024-05",452,731],["2024-06",461,550],["2024-07",487,604],["2024-08",386,466],
-    ["2024-09",420,484],["2024-10",427,481],["2024-11",357,493],["2024-12",421,471],
-    ["2025-01",378,481],["2025-02",489,616],["2025-03",471,516],["2025-04",285,493],
-    ["2025-05",367,435],["2025-06",379,528],["2025-07",364,456],["2025-08",357,448],
-    ["2025-09",353,445],["2025-10",372,465],["2025-11",435,582],["2025-12",413,547],
-    ["2026-01",405,404],["2026-02",556,597],["2026-03",429,467],["2026-04",413,465],
-    ["2026-05",557,552],["2026-06",588,497],["2026-07",566,437],  ],
-  // On-chart annotations. cat: "money" (rates/layoffs/macro), "ai", "cross". row: vertical lane 0..2.
-  annotations: [
-    { ym: "2020-03", label: "COVID",                        sub: "Mar 2020", cat: "money", row: 0 },
-    { ym: "2022-03", label: "First Fed hike",               sub: "Mar 2022", cat: "money", row: 1 },
-    { ym: "2022-11", label: "ChatGPT",                      sub: "Nov 2022", cat: "ai",    row: 0 },
-    { ym: "2023-01", label: "Big-tech layoffs",             sub: "Jan 2023", cat: "money", row: 1, dx: 48 },
-    { ym: "2024-09", label: "Fed cuts begin — no rebound", sub: "Sep 2024", cat: "money", row: 0 },
-    { ym: "2025-02", label: "Claude Code",                  sub: "Feb 2025", cat: "ai",    row: 1, dx: 14 },
+    ["2019-01",236,951],["2019-02",172,828],["2019-03",220,864],["2019-04",290,858],
+    ["2019-05",260,1007],["2019-06",205,786],["2019-07",433,891],["2019-08",252,843],
+    ["2019-09",156,703],["2019-10",361,891],["2019-11",244,732],["2019-12",239,666],
+    ["2020-01",236,694],["2020-02",213,673],["2020-03",333,769],["2020-04",501,597],
+    ["2020-05",317,683],["2020-06",294,654],["2020-07",278,676],["2020-08",404,825],
+    ["2020-09",336,696],["2020-10",279,807],["2020-11",242,802],["2020-12",262,759],
+    ["2021-01",272,839],["2021-02",225,1043],["2021-03",217,959],["2021-04",217,964],
+    ["2021-05",231,913],["2021-06",211,1029],["2021-07",159,976],["2021-08",213,895],
+    ["2021-09",208,955],["2021-10",188,837],["2021-11",230,1007],["2021-12",193,813],
+    ["2022-01",222,756],["2022-02",242,869],["2022-03",245,854],["2022-04",172,785],
+    ["2022-05",262,829],["2022-06",217,841],["2022-07",231,605],["2022-08",285,745],
+    ["2022-09",286,608],["2022-10",263,550],["2022-11",297,627],["2022-12",187,563],
+    ["2023-01",377,521],["2023-02",383,580],["2023-03",383,628],["2023-04",455,573],
+    ["2023-05",355,499],["2023-06",425,528],["2023-07",341,444],["2023-08",440,524],
+    ["2023-09",377,494],["2023-10",491,638],["2023-11",369,594],["2023-12",392,500],
+    ["2024-01",454,480],["2024-02",462,535],["2024-03",428,481],["2024-04",452,483],
+    ["2024-05",448,726],["2024-06",456,546],["2024-07",484,601],["2024-08",383,462],
+    ["2024-09",413,483],["2024-10",420,480],["2024-11",352,491],["2024-12",418,471],
+    ["2025-01",372,481],["2025-02",484,616],["2025-03",465,516],["2025-04",277,490],
+    ["2025-05",364,432],["2025-06",370,523],["2025-07",357,449],["2025-08",350,445],
+    ["2025-09",344,443],["2025-10",365,464],["2025-11",429,578],["2025-12",407,544],
+    ["2026-01",395,399],["2026-02",544,591],["2026-03",413,458],["2026-04",394,453],
+    ["2026-05",529,540],["2026-06",555,487],["2026-07",512,414],["2026-08",550,362],
+    ["2026-09",520,386],["2026-10",657,377],["2026-11",643,374],["2026-12",779,319],
   ],
   // Month-keyed event notes surfaced in the tooltip (from LinkedIn-posts/data/hn-hiring/events.csv)
   events: {
@@ -189,7 +182,7 @@ const g = svg.append("g").attr("transform", `translate(${M.left},${M.top})`);
 // and endpoint marker get breathing room at the right edge
 const lastDate = series[series.length - 1].date;
 const x = d3.scaleTime()
-  .domain([series[0].date, parseYm("2026-12")])
+  .domain([series[0].date, d3.timeMonth.offset(lastDate, 1)])
   .range([0, width]);
 const y = d3.scaleLinear()
   .domain([0, 1200])
@@ -243,7 +236,7 @@ g.append("text")
   .attr("text-anchor", "middle")
   .attr("fill", c.textMuted).attr("font-family", theme.font)
   .attr("font-size", theme.axis.size + "px")
-  .text("Jul 2026");
+  .text(d3.timeFormat("%b %Y")(lastDate));
 
 // Y axis
 const yAxis = g.append("g")
@@ -264,8 +257,8 @@ g.append("text")
 
 // ============================================================
 // CROSSOVER BAND — sustained run where seekers > offers.
-// Single-month blips (Jan 2026) stay visible in the lines and
-// tooltip; only runs of 2+ months earn a shaded band.
+// Single-month blips stay visible in the lines and the tooltip;
+// only runs of 2+ months earn a shaded band.
 // ============================================================
 const crossRuns = [];
 let run = null;
@@ -301,18 +294,20 @@ crossRuns.filter(r => r.months >= 2).forEach(r => {
   bandLabel.append("tspan").attr("x", (x0 + x1) / 2).attr("dy", 14).text("in the series");
 });
 
-// Dashed marker where the sustained crossover begins (May 2026).
-// The literal first single-month flip is Jan 2026 — visible in the
-// lines and the tooltip — but the durable regime change starts here.
-const crossStart = parseYm("2026-05");
-g.append("line")
-  .attr("x1", x(crossStart)).attr("x2", x(crossStart))
-  .attr("y1", 34).attr("y2", height)
-  .attr("stroke", seriesColor.seekers)
-  .attr("stroke-opacity", 0.5)
-  .attr("stroke-width", 1)
-  .attr("stroke-dasharray", "4 3")
-  .attr("clip-path", "url(#line-clip)");
+// Dashed marker where the sustained crossover begins: the first run of
+// two or more consecutive months in which seekers outnumber openings.
+const sustained = crossRuns.find(r => r.months >= 2);
+const crossStart = sustained ? sustained.from : null;
+if (crossStart) {
+  g.append("line")
+    .attr("x1", x(crossStart)).attr("x2", x(crossStart))
+    .attr("y1", 34).attr("y2", height)
+    .attr("stroke", seriesColor.seekers)
+    .attr("stroke-opacity", 0.5)
+    .attr("stroke-width", 1)
+    .attr("stroke-dasharray", "4 3")
+    .attr("clip-path", "url(#line-clip)");
+}
 
 // ============================================================
 // DIFFERENCE FILL — the seeker-over-hiring wedge, from the exact
@@ -321,6 +316,7 @@ g.append("line")
 // The honest way to amplify the crossover — the axis stays uniform.
 // ============================================================
 const crossX = (() => {
+  if (!crossStart) return null;
   for (let i = 1; i < series.length; i++) {
     const a = series[i - 1], b = series[i];
     if (a.seekers <= a.hiring && b.seekers > b.hiring && b.date >= crossStart) {
@@ -409,7 +405,7 @@ endBlocks.forEach(s => {
     .attr("fill", c.textMuted).attr("font-family", theme.font)
     .attr("font-size", theme.axis.size + "px")
     .attr("font-weight", 400)
-    .text("in Jul ’26");
+    .text(d3.timeFormat("in %b ’%y")(lastDate));
 });
 
 // ============================================================
