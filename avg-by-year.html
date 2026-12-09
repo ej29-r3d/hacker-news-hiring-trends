@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jan–Jul Monthly Averages by Year — Grouped Bars</title>
+<title>Monthly Averages by Year — Grouped Bars</title>
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
 </style>
@@ -51,23 +51,27 @@ const theme = {
 };
 
 // ============================================================
-// DATA — Jan–Jul monthly averages per year, both threads
+// DATA — whole-year monthly averages per year, both threads
 // ============================================================
 const data = {
   title: "Monthly averages by year",
-  subtitle: "Average monthly comments in the January–July threads of each year. 2026 is the first year job-seeker comments outnumber hiring comments.",
-  source: "Source: Hacker News monthly threads, as of Jul 21, 2026",
+  subtitle: "Average monthly comments across each year's threads, 2015 onward (the seekers thread only began in July 2014). 2026, through Dec 9, is the first year job-seeker comments outnumber hiring comments.",
+  source: "Source: Hacker News monthly threads, as of Dec 9, 2026",
   seriesHiring: "Who is hiring?",
   seriesSeekers: "Who wants to be hired?",
   rows: [
-    { year: "2019", hiring: 884, seekers: 261 },
-    { year: "2020", hiring: 678, seekers: 312 },
-    { year: "2021", hiring: 961, seekers: 219 },
-    { year: "2022", hiring: 792, seekers: 229 },
-    { year: "2023", hiring: 540, seekers: 391 },
-    { year: "2024", hiring: 553, seekers: 458 },
-    { year: "2025", hiring: 504, seekers: 390 },
-    { year: "2026", hiring: 488, seekers: 502 },
+    { year: "2015", hiring: 766, seekers: 147 },
+    { year: "2016", hiring: 866, seekers: 177 },
+    { year: "2017", hiring: 1031, seekers: 139 },
+    { year: "2018", hiring: 1006, seekers: 98 },
+    { year: "2019", hiring: 835, seekers: 256 },
+    { year: "2020", hiring: 720, seekers: 308 },
+    { year: "2021", hiring: 936, seekers: 214 },
+    { year: "2022", hiring: 719, seekers: 242 },
+    { year: "2023", hiring: 544, seekers: 399 },
+    { year: "2024", hiring: 520, seekers: 431 },
+    { year: "2025", hiring: 498, seekers: 382 },
+    { year: "2026", hiring: 430, seekers: 541 },
   ],
 };
 
@@ -109,7 +113,7 @@ const g = svg.append("g").attr("transform", `translate(${M.left},${M.top})`);
 
 const x0 = d3.scaleBand().domain(data.rows.map(d => d.year)).range([0, width]).paddingInner(0.25).paddingOuter(0.08);
 const x1 = d3.scaleBand().domain(["hiring", "seekers"]).range([0, x0.bandwidth()]).paddingInner(0.06);
-const y = d3.scaleLinear().domain([0, 1000]).range([height, 0]);
+const y = d3.scaleLinear().domain([0, 1050]).range([height, 0]);
 
 g.append("g").call(d3.axisLeft(y).ticks(5).tickSize(-width).tickFormat(""))
   .call(sel => { sel.selectAll("line").attr("stroke", c.gridLine); sel.select(".domain").remove(); });
