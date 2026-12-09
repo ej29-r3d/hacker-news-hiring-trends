@@ -231,12 +231,13 @@ xAxisMinor.select(".domain").remove();
 xAxisMinor.selectAll("line").attr("stroke", c.border);
 
 // Endpoint month label under the axis
-g.append("text")
-  .attr("x", x(lastDate)).attr("y", height + 20)
-  .attr("text-anchor", "middle")
-  .attr("fill", c.textMuted).attr("font-family", theme.font)
-  .attr("font-size", theme.axis.size + "px")
-  .text(d3.timeFormat("%b %Y")(lastDate));
+// Commented out as end of year overlaps with month
+// g.append("text")
+//   .attr("x", x(lastDate)).attr("y", height + 20)
+//   .attr("text-anchor", "middle")
+//   .attr("fill", c.textMuted).attr("font-family", theme.font)
+//   .attr("font-size", theme.axis.size + "px")
+//   .text(d3.timeFormat("%b %Y")(lastDate));
 
 // Y axis
 const yAxis = g.append("g")
